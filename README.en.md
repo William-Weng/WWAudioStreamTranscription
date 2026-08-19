@@ -44,6 +44,7 @@ If this is a local package, you can also select:
 
 | API | Description |
 | --- | --- |
+| `requestAuthorization()` | Requests speech recognition authorization. |
 | `init(locale:shouldReportPartialResults:)` | Creates a `WWAudioStreamTranscription` instance. |
 | `append(_:)` | Receives an external PCM audio buffer and appends it to the recognition request. |
 | `start()` | Starts the speech recognition task. |

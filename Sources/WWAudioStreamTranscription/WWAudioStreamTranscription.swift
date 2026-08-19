@@ -42,6 +42,22 @@ public final class WWAudioStreamTranscription {
     }
 }
 
+// MARK: - Public Static API
+public extension WWAudioStreamTranscription {
+    
+    /// 請求語音辨識授權，並回傳授權狀態
+    ///
+    /// - Returns: SFSpeechRecognizer 的授權狀態
+    static func requestAuthorization() async -> SFSpeechRecognizerAuthorizationStatus {
+        
+        await withCheckedContinuation { continuation in
+            SFSpeechRecognizer.requestAuthorization { status in
+                continuation.resume(returning: status)
+            }
+        }
+    }
+}
+
 // MARK: - Public API
 public extension WWAudioStreamTranscription {
 
