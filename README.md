@@ -69,7 +69,7 @@
 - `WWAudioStreamTranscriptionResult`：封裝辨識結果的文字與是否為最終結果
 - `WWAudioStreamTranscriptionError`：轉寫過程可能發生的錯誤類型
 
-## 🧪 簡單範例
+## 🧪 [簡單範例](https://github.com/William-Weng/RealTimeSpeechToText)
 
 ```swift
 private extension SpeechViewModel {

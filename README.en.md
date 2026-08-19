@@ -69,7 +69,7 @@ If this is a local package, you can also select:
 - `WWAudioStreamTranscriptionResult`: Encapsulates the recognized text and whether the result is final
 - `WWAudioStreamTranscriptionError`: Describes errors that may occur during transcription
 
-## 🧪 Simple Example
+## 🧪 [Simple Example](https://github.com/William-Weng/RealTimeSpeechToText)
 
 ```swift
 private extension SpeechViewModel {
