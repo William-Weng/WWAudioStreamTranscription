@@ -45,7 +45,7 @@
 | API | 說明 |
 | --- | --- |
 | `requestAuthorization()` | 請求語音辨識授權。 |
-| `init(locale:shouldReportPartialResults:)` | 建立 WWAudioStreamTranscription 實體。 |
+| `init(locale:shouldReportPartialResults:addsPunctuation:)` | 建立 WWAudioStreamTranscription 實體。 |
 | `append(buffer:)` | 接收外部傳入的 PCM 音訊 buffer，並附加到辨識請求中。 |
 | `start()` | 啟動語音辨識 task。 |
 | `finish()` | 結束目前辨識，保留處理已經傳入的音訊機會。 |

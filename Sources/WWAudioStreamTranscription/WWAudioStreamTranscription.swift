@@ -29,8 +29,9 @@ public final class WWAudioStreamTranscription {
     /// - Parameters:
     ///   - locale: 語音辨識使用的語言區域設定
     ///   - shouldReportPartialResults: 是否回報部分結果（即即時辨識結果）
+    ///   - addsPunctuation: 是否自動在辨識出的文字中加入標點符號
     /// - Throws: 若該語言區域不被支援，則拋出 WWAudioStreamTranscriptionError.unsupportedLocale
-    public init(locale: Locale, shouldReportPartialResults: Bool = true) throws {
+    public init(locale: Locale, shouldReportPartialResults: Bool = true, addsPunctuation: Bool = true) throws {
         
         guard let recognizer = SFSpeechRecognizer(locale: locale) else {
             throw WWAudioStreamTranscriptionError.unsupportedLocale(locale)
@@ -39,6 +40,7 @@ public final class WWAudioStreamTranscription {
         self.recognizer = recognizer
         self.request = .init()
         self.request.shouldReportPartialResults = shouldReportPartialResults
+        self.request.addsPunctuation = addsPunctuation
     }
 }
 
